@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consultar Info Jugadores</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </head>
+  <body id="container">
+    <video autoplay muted loop id="video">
+      <source src="Fut.mp4" type="video/mp4" />
+    </video>
+
+    <h1>⚽ Consulta datos sobre un Jugador ⚽</h1>
+
+    <input type="text" name="input_jugador" id="input_jugador" placeholder="Ej: Cristiano Ronaldo" />
+    <button id="button_search" onclick="obtenerValorInput()">Buscar</button>
+
+    <div id="player-information">
+      <h3>Información del Jugador</h3>
+      <div id="show-info"></div>
+    </div>
+  </body>
+</html>
